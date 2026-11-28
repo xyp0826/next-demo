@@ -25,6 +25,12 @@ const config = {
     '!**/*.d.ts',
   ],
   coveragePathIgnorePatterns: ['/node_modules/', '<rootDir>/.storybook/'],
+  // 单元测试覆盖率门槛：行覆盖率不得低于 50%
+  coverageThreshold: {
+    global: {
+      lines: 50,
+    },
+  },
 };
 
 export default createJestConfig(config);

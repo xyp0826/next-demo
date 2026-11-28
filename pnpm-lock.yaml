@@ -21,7 +21,7 @@ importers:
         specifier: ^5.62.0
         version: 5.108.2(@types/react@19.3.0)(react@19.3.1)
       '@xiaoyuepeng/ui':
-        specifier: file:/Users/xiaoyuepeng/Desktop/study/components
+        specifier: file:../components
         version: file:../components(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx:
         specifier: ^2.1.1
