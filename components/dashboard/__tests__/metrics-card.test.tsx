@@ -6,13 +6,13 @@ import { useMetrics } from '@/hooks/use-metrics';
 import type { MetricSnapshot } from '@/types';
 
 jest.mock('@/hooks/use-metrics', () => ({ useMetrics: jest.fn() }));
-jest.mock('@xiaoyuepeng/ui', () => {
-  const actual = jest.requireActual('@xiaoyuepeng/ui');
+jest.mock('@sean9527/ui', () => {
+  const actual = jest.requireActual('@sean9527/ui');
   return { ...actual, message: { success: jest.fn() } };
 });
 
 const mockedUseMetrics = jest.mocked(useMetrics);
-const mockedMessage = jest.requireMock('@xiaoyuepeng/ui').message as { success: jest.Mock };
+const mockedMessage = jest.requireMock('@sean9527/ui').message as { success: jest.Mock };
 
 const snapshot: MetricSnapshot = {
   timestamp: '2026-11-21T08:00:00.000Z',

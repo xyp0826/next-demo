@@ -8,7 +8,7 @@ import {
   UsersIcon,
 } from '@heroicons/react/24/outline';
 
-import { Button, message } from '@xiaoyuepeng/ui';
+import { Button, message } from '@sean9527/ui';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { useMetrics } from '@/hooks/use-metrics';

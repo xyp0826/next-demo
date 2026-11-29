@@ -6,13 +6,13 @@ import { useProducts } from '@/hooks/use-products';
 import type { Product } from '@/types';
 
 jest.mock('@/hooks/use-products', () => ({ useProducts: jest.fn() }));
-jest.mock('@xiaoyuepeng/ui', () => {
-  const actual = jest.requireActual('@xiaoyuepeng/ui');
+jest.mock('@sean9527/ui', () => {
+  const actual = jest.requireActual('@sean9527/ui');
   return { ...actual, message: { success: jest.fn() } };
 });
 
 const mockedUseProducts = jest.mocked(useProducts);
-const mockedMessage = jest.requireMock('@xiaoyuepeng/ui').message as { success: jest.Mock };
+const mockedMessage = jest.requireMock('@sean9527/ui').message as { success: jest.Mock };
 
 const products: Product[] = [
   {

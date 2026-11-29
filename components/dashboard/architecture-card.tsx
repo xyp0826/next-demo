@@ -2,7 +2,7 @@
 
 import { ArrowsRightLeftIcon } from '@heroicons/react/24/outline';
 
-import { Button, Modal } from '@xiaoyuepeng/ui';
+import { Button, Modal } from '@sean9527/ui';
 
 import { MermaidDiagram } from '@/components/charts/mermaid-diagram';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';

@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-import { Badge, Button, message, Table, Tag, type TableColumn } from '@xiaoyuepeng/ui';
+import { Badge, Button, message, Table, Tag, type TableColumn } from '@sean9527/ui';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { useProducts } from '@/hooks/use-products';

@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 
 import { Providers } from './providers';
 import './globals.css';
-import '@xiaoyuepeng/ui/style.css';
+import '@sean9527/ui/style.css';
 
 export const metadata: Metadata = {
   title: '运营数据看板 | React + Next.js Starter',

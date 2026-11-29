@@ -3,7 +3,7 @@
 import { ChartBarSquareIcon, MoonIcon, SunIcon } from '@heroicons/react/24/solid';
 import { useEffect, useState } from 'react';
 
-import { Avatar, Badge, Switch } from '@xiaoyuepeng/ui';
+import { Avatar, Badge, Switch } from '@sean9527/ui';
 
 export function DashboardHeader() {
   const [isDark, setIsDark] = useState(false);
